@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Farah & Haikal</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fcfbf9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        .hero {
+            background-color: #eaddd7;
+            padding: 80px 20px;
+            background-image: url('https://cdn-uploads.owlink.id/static_couple_female_photo.jpg'); /* Ganti dengan foto prewed Anda */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.2em;
+            letter-spacing: 2px;
+        }
+        .section {
+            padding: 50px 20px;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #8b6d5c;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .quote {
+            font-style: italic;
+            color: #777;
+            font-size: 0.9em;
+            padding: 0 20px;
+        }
+        .couple-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .person {
+            background: #fdfbf9;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #f0e6e1;
+        }
+        .person h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+            color: #5c4a42;
+            margin-bottom: 5px;
+        }
+        .person p {
+            margin: 5px 0;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .ig-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #8b6d5c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .event-box {
+            background-color: #8b6d5c;
+            color: white;
+            padding: 30px 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .event-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+        .event-box p {
+            margin: 10px 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #8b6d5c;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HEADER -->
+        <div class="hero">
+            <p>THE WEDDING OF</p>
+            <h1>Farah & Haikal</h1>
+        </div>
+
+        <!-- QUOTE -->
+        <div class="section">
+            <p class="quote">"The best and most beautiful things in this world cannot be seen or even heard, but must be felt with the heart."</p>
+        </div>
+
+        <!-- MEMPELAI -->
+        <div class="section" style="background-color: #faf5f2;">
+            <h2>Mempelai</h2>
+            
+            <div class="couple-wrapper">
+                <!-- Mempelai Wanita -->
+                <div class="person">
+                    <h3>Farah Izzatunnisa</h3>
+                    <p>Putri ke-5 dari</p>
+                    <p><b>Bapak Anwar Sanusi & Ibu Surini</b></p>
+                    <p>Warukawung, Kec. Depok, Kab. Cirebon</p>
+                    <a href="https://instagram.com/frhwarin_" class="ig-link" target="_blank">@frhwarin_</a>
+                </div>
+
+                <h2>&amp;</h2>
+
+                <!-- Mempelai Pria -->
+                <div class="person">
+                    <h3>Muhammad Haikal</h3>
+                    <p>Putra ke-3 dari</p>
+                    <p><b>Bapak Sulaiman & Ibu Nenah Maliya</b></p>
+                    <p>Singapura</p>
+                    <a href="https://instagram.com/_mhaikalbs_" class="ig-link" target="_blank">@_mhaikalbs_</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACARA -->
+        <div class="section">
+            <h2>Acara</h2>
+            <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan do'a restu.</p>
+            
+            <div class="event-box">
+                <h3>Akad Nikah</h3>
+                <p>📅 [04]</p> <!-- Silakan isi tanggal -->
+                <p>⏰ Pukul [WAKTU] WIB</p>
+                <p>📍 [LOKASI AKAD]</p>
+            </div>
+
+            <div class="event-box">
+                <h3>Resepsi</h3>
+                <p>📅 [TANGGAL RESEPSI]</p> <!-- Silakan isi tanggal -->
+                <p>⏰ Pukul [WAKTU] WIB - Selesai</p>
+                <p>📍 [LOKASI RESEPSI]</p>
+            </div>
+            
+            <a href="#" class="btn" style="background-color: #8b6d5c; color: white; border: 1px solid #8b6d5c;">Buka Peta Lokasi</a>
+        </div>
+
+        <!-- PENUTUP -->
+        <div class="section" style="background-color: #f3ece8;">
+            <h2>Moment yang Berharga</h2>
+            <p class="quote">"Menciptakan kenangan adalah hadiah yang tak ternilai harganya. Kenangan akan bertahan seumur hidup; benda-benda hanya dalam waktu singkat."</p>
+            <br><br>
+            <p>Terima Kasih,</p>
+            <h3>Farah & Haikal</h3>
+        </div>
+    </div>
+
+</body>
+</html>
